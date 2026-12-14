@@ -7,7 +7,7 @@
 <meta name="description" content="Sasikanth Hospital, Subbaraopeta, Tadepalligudem. Skin, general medicine and diabetes care by Dr. D. Sasikanth Reddy and Dr. D. Ramya Krishna.">
 <link rel="icon" href="images/Hospital logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Fraunces:wght@400;500;600&family=Noto+Sans+Telugu:wght@400;500;600&family=Noto+Serif+Telugu:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Fraunces:wght@400;500;600&family=Noto+Sans+Telugu:wght@400;500;600&family=Noto+Serif+Telugu:wght@400;700&family=Abril+Fatface&display=swap" rel="stylesheet">
 <style>
 :root{--beige:#EFE6D6;--cream:#FBF8F2;--green:#0F4A38;--deep:#0A3226;--tan:#B8935A;--ink:#1d2a24;--line:rgba(15,74,56,.18);--r:18px}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -41,7 +41,10 @@ nav{position:fixed;z-index:50;top:12px;left:50%;transform:translateX(-50%);width
 /* hero */
 .hero{min-height:100svh;display:flex;align-items:center;padding:92px 0 36px;background:linear-gradient(180deg,var(--beige),var(--cream))}.hero .wrap{width:min(1320px,100% - clamp(32px,5vw,80px))}
 .hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(24px,5vw,64px);align-items:center}
-.hero h1{font-size:clamp(30px,3.9vw,54px);margin:12px 0 16px;letter-spacing:-.02em}
+.hero h1{font-size:clamp(24px,2.7vw,40px);margin:12px 0 14px;letter-spacing:-.01em}
+.bigname{position:relative;font-family:'Abril Fatface','Noto Serif Telugu',serif;font-weight:400;font-size:clamp(46px,6.6vw,100px);line-height:1;letter-spacing:-.01em;color:var(--green);padding-bottom:20px;margin-bottom:20px}
+.bigname::after{content:'';position:absolute;left:0;bottom:0;width:110px;height:6px;border-radius:6px;background:var(--tan)}
+html[lang=te] .bigname{font-weight:700;font-size:clamp(38px,5vw,78px);line-height:1.2}
 .tag{display:inline-block;padding:6px 14px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--green);font-weight:500;font-size:14px}
 .hero p{max-width:46ch;color:#42534a;margin-bottom:26px}
 .cta{display:flex;flex-wrap:wrap;gap:12px}
@@ -155,6 +158,7 @@ footer{background:var(--deep);color:#b8d0c5;text-align:center;padding:20px 16px;
 <header class="hero" id="home">
   <div class="wrap">
     <div>
+      <div class="bigname" data-i="name"></div>
       <span class="tag" data-i="tagline"></span>
       <h1 data-i="h1"></h1>
       <p data-i="sub"></p>
