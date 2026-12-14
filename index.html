@@ -60,7 +60,14 @@ html[lang=te] .bigname{font-weight:700;font-size:clamp(28px,3.4vw,52px);line-hei
 @media(max-width:820px){.hero{min-height:0}.hero .wrap{grid-template-columns:1fr}.show{height:auto;width:100%;aspect-ratio:1/1.08}}
 
 /* quick strip */
-.strip{background:var(--green);color:#fff;padding:22px 0}
+.strip{background:var(--green);color:#fff;padding:15px 0;overflow:hidden}
+.mq{overflow:hidden}
+.mt{display:flex;width:max-content;animation:mq 45s linear infinite}
+.mt:hover{animation-play-state:paused}
+.g{display:flex;flex-shrink:0;white-space:nowrap;font-weight:500;font-size:15px}
+.g span{padding:0 16px}.g .st{color:#e3c58d;letter-spacing:.1em;padding:0 28px}
+@keyframes mq{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.mt{animation:none}.mq{overflow-x:auto}}
 .strip .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px 28px;font-size:15px}
 .strip b{font-weight:600}
 
@@ -173,11 +180,7 @@ footer{background:var(--deep);color:#b8d0c5;text-align:center;padding:20px 16px;
   </div>
 </header>
 
-<div class="strip"><div class="wrap">
-  <span><b data-i="st1"></b> <span data-i="st1v"></span></span>
-  <span><b data-i="st2"></b> <span data-i="st2v"></span></span>
-  <span><b data-i="st3"></b> 7013037907</span>
-</div></div>
+<div class="strip" aria-label="Timings and emergency number"><div class="mq"><div class="mt" id="mt"></div></div></div>
 
 <section class="about" id="about"><div class="wrap">
   <div><h2 data-i="a_h"></h2><p class="lead" style="margin-bottom:16px" data-i="a_p1"></p><p class="lead" data-i="a_p2"></p><a class="btn ghost" href="#services" data-i="a_btn"></a></div>
@@ -255,7 +258,7 @@ footer{background:var(--deep);color:#b8d0c5;text-align:center;padding:20px 16px;
 const IMG='images/', VID='videos/';
 const T={
 en:{name:'Sasikanth Hospital',n_about:'About',n_services:'Services',n_doctors:'Doctors',n_gallery:'Gallery',n_videos:'Videos',n_faq:'FAQs',n_contact:'Contact',book:'Book now',
-tagline:'Skin, General & Diabetes',namesub:'Renowned skin and health care in the town of Tadepalligudem.',h1:'Caring for your skin and your health, under one roof.',sub:'Skin, general medicine and diabetes care in Tadepalligudem, with two experienced doctors and emergency services open round the clock.',book2:'Book an appointment',call:'Call 7013037907',
+rb1:'Monday – Saturday: 10:00 AM – 02:00 PM and 05:00 PM – 08:00 PM',rb2:'Sunday: 10:00 AM – 01:00 PM',rb3:'Emergency 24/7 : 7013037907',tagline:'Skin, General & Diabetes',namesub:'Renowned skin and health care in the town of Tadepalligudem.',h1:'Caring for your skin and your health, under one roof.',sub:'Skin, general medicine and diabetes care in Tadepalligudem, with two experienced doctors and emergency services open round the clock.',book2:'Book an appointment',call:'Call 7013037907',
 st1:'Mon–Sat:',st1v:'10 AM–2 PM, 5 PM–8 PM',st2:'Sunday:',st2v:'10 AM–1 PM',st3:'Emergency 24/7:',
 a_h:'About Sasikanth Hospital',a_p1:'Sasikanth Hospital in Subbaraopeta, Tadepalligudem brings dermatology, general medicine and diabetes care together in one place, so families do not have to travel far for common and specialised needs.',a_p2:'Our doctors explain your condition in plain words, agree a treatment plan with you, and support you through follow-up. The hospital has an ICU, a modern lab and a medical pharmacy.',a_btn:'See our services',
 s_h:'Our services',s_p:'From everyday illness to skin and hair treatments, here is what we offer.',
@@ -269,7 +272,7 @@ c_h:'Visit or contact us',c_addr:'Address',c_phone:'Phone & WhatsApp',c_time:'Ti
 fm_h:'Request an appointment',fm_n:'Your name',fm_p:'Mobile number',fm_m:'Tell us your concern (optional)',fm_b:'Send on WhatsApp',fm_note:'This opens WhatsApp with your details filled in. You can also call 7013037907.',
 wa:'Hello Sasikanth Hospital, I would like to book an appointment.',cap:['Dr. D. Sasikanth Reddy','Dr. D. Ramya Krishna','Our hospital','Hospital entrance']},
 te:{name:'శశికాంత్ హాస్పిటల్',n_about:'మా గురించి',n_services:'సేవలు',n_doctors:'వైద్యులు',n_gallery:'గ్యాలరీ',n_videos:'వీడియోలు',n_faq:'ప్రశ్నలు',n_contact:'సంప్రదించండి',book:'అపాయింట్‌మెంట్',
-tagline:'చర్మం, జనరల్ & డయాబెటిస్',namesub:'తాడేపల్లిగూడెం పట్టణంలో ప్రసిద్ధ చర్మ మరియు ఆరోగ్య సంరక్షణ.',h1:'మీ చర్మానికి, మీ ఆరోగ్యానికి ఒకే చోట శ్రద్ధ.',sub:'తాడేపల్లిగూడెంలో చర్మ వ్యాధులు, సాధారణ వైద్యం మరియు మధుమేహ సంరక్షణ. ఇద్దరు అనుభవజ్ఞులైన వైద్యులు, 24 గంటల అత్యవసర సేవలు.',book2:'అపాయింట్‌మెంట్ బుక్ చేయండి',call:'కాల్ చేయండి 7013037907',
+rb1:'సోమవారం – శనివారం: ఉ. 10:00 – మ. 02:00 మరియు సా. 05:00 – రా. 08:00',rb2:'ఆదివారం: ఉ. 10:00 – మ. 01:00',rb3:'అత్యవసరం 24/7 : 7013037907',tagline:'చర్మం, జనరల్ & డయాబెటిస్',namesub:'తాడేపల్లిగూడెం పట్టణంలో ప్రసిద్ధ చర్మ మరియు ఆరోగ్య సంరక్షణ.',h1:'మీ చర్మానికి, మీ ఆరోగ్యానికి ఒకే చోట శ్రద్ధ.',sub:'తాడేపల్లిగూడెంలో చర్మ వ్యాధులు, సాధారణ వైద్యం మరియు మధుమేహ సంరక్షణ. ఇద్దరు అనుభవజ్ఞులైన వైద్యులు, 24 గంటల అత్యవసర సేవలు.',book2:'అపాయింట్‌మెంట్ బుక్ చేయండి',call:'కాల్ చేయండి 7013037907',
 st1:'సోమ–శని:',st1v:'ఉ. 10–మ. 2, సా. 5–రా. 8',st2:'ఆదివారం:',st2v:'ఉ. 10–మ. 1',st3:'అత్యవసరం 24/7:',
 a_h:'శశికాంత్ హాస్పిటల్ గురించి',a_p1:'తాడేపల్లిగూడెం, సుబ్బారావుపేటలోని శశికాంత్ హాస్పిటల్‌లో చర్మ వైద్యం, జనరల్ మెడిసిన్ మరియు మధుమేహ సంరక్షణ ఒకే చోట అందుబాటులో ఉన్నాయి.',a_p2:'మా వైద్యులు మీ సమస్యను సులభమైన మాటల్లో వివరించి, మీతో చర్చించి చికిత్స ప్రణాళికను నిర్ణయిస్తారు. ఐసీయూ, ఆధునిక ల్యాబ్, మెడికల్ ఫార్మసీ సదుపాయాలు ఉన్నాయి.',a_btn:'మా సేవలు చూడండి',
 s_h:'మా సేవలు',s_p:'రోజువారీ అనారోగ్యాల నుండి చర్మం, జుట్టు చికిత్సల వరకు మేము అందించే సేవలు.',
@@ -326,8 +329,9 @@ function render(){
   $('#sgrid').innerHTML=S.map(s=>`<div class="card${s[3]?' em':''}"><h3>${lang=='en'?s[0]:s[1]}</h3><p>${s[2]}</p></div>`).join('');
   $('#faqs').innerHTML=F.map(f=>`<details><summary>${lang=='en'?f[0]:f[1]}</summary><p>${lang=='en'?f[2]:f[3]}</p></details>`).join('');
   $('#gal').querySelectorAll('figcaption').forEach((c,i)=>c.textContent=GAL[i][1]);
-  showSlide(si);vtitle();
+  showSlide(si);vtitle();ribbon();
 }
+function ribbon(){const d=T[lang],u=`<span>${d.rb1}</span><span>|</span><span>${d.rb2}</span><span>|</span><span>${d.rb3}</span><span class="st">*******</span>`,g=`<div class="g">${u+u+u}</div>`;$('#mt').innerHTML=g+g.replace('class="g"','class="g" aria-hidden="true"')}
 document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>{lang=b.dataset.l;render()});
 
 // hero slideshow
