@@ -42,9 +42,10 @@ nav{position:fixed;z-index:50;top:12px;left:50%;transform:translateX(-50%);width
 .hero{min-height:100svh;display:flex;align-items:center;padding:92px 0 36px;background:linear-gradient(180deg,var(--beige),var(--cream))}.hero .wrap{width:min(1320px,100% - clamp(32px,5vw,80px))}
 .hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(24px,5vw,64px);align-items:center}
 .hero h1{font-size:clamp(24px,2.7vw,40px);margin:12px 0 14px;letter-spacing:-.01em}
-.bigname{position:relative;font-family:'Abril Fatface','Noto Serif Telugu',serif;font-weight:400;font-size:clamp(46px,6.6vw,100px);line-height:1;letter-spacing:-.01em;color:var(--green);padding-bottom:20px;margin-bottom:20px}
-.bigname::after{content:'';position:absolute;left:0;bottom:0;width:110px;height:6px;border-radius:6px;background:var(--tan)}
-html[lang=te] .bigname{font-weight:700;font-size:clamp(38px,5vw,78px);line-height:1.2}
+.bigname{position:relative;display:block;width:fit-content;max-width:100%;font-family:'Abril Fatface','Noto Serif Telugu',serif;font-weight:400;font-size:clamp(32px,4.3vw,62px);line-height:1.08;letter-spacing:-.005em;color:var(--green);padding-bottom:12px}
+.bigname::after{content:'';position:absolute;left:0;right:0;bottom:0;height:5px;border-radius:5px;background:var(--tan)}
+html[lang=te] .bigname{font-weight:700;font-size:clamp(28px,3.4vw,52px);line-height:1.25}
+.namesub{margin:12px 0 18px;font-size:clamp(15px,1.3vw,19px);color:#42534a;font-style:italic;max-width:none}
 .tag{display:inline-block;padding:6px 14px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--green);font-weight:500;font-size:14px}
 .hero p{max-width:46ch;color:#42534a;margin-bottom:26px}
 .cta{display:flex;flex-wrap:wrap;gap:12px}
@@ -159,6 +160,7 @@ footer{background:var(--deep);color:#b8d0c5;text-align:center;padding:20px 16px;
   <div class="wrap">
     <div>
       <div class="bigname" data-i="name"></div>
+      <p class="namesub" data-i="namesub"></p>
       <span class="tag" data-i="tagline"></span>
       <h1 data-i="h1"></h1>
       <p data-i="sub"></p>
@@ -253,7 +255,7 @@ footer{background:var(--deep);color:#b8d0c5;text-align:center;padding:20px 16px;
 const IMG='images/', VID='videos/';
 const T={
 en:{name:'Sasikanth Hospital',n_about:'About',n_services:'Services',n_doctors:'Doctors',n_gallery:'Gallery',n_videos:'Videos',n_faq:'FAQs',n_contact:'Contact',book:'Book now',
-tagline:'Skin, General & Diabetes',h1:'Caring for your skin and your health, under one roof.',sub:'Skin, general medicine and diabetes care in Tadepalligudem, with two experienced doctors and emergency services open round the clock.',book2:'Book an appointment',call:'Call 7013037907',
+tagline:'Skin, General & Diabetes',namesub:'Renowned skin and health care in the town of Tadepalligudem.',h1:'Caring for your skin and your health, under one roof.',sub:'Skin, general medicine and diabetes care in Tadepalligudem, with two experienced doctors and emergency services open round the clock.',book2:'Book an appointment',call:'Call 7013037907',
 st1:'Mon–Sat:',st1v:'10 AM–2 PM, 5 PM–8 PM',st2:'Sunday:',st2v:'10 AM–1 PM',st3:'Emergency 24/7:',
 a_h:'About Sasikanth Hospital',a_p1:'Sasikanth Hospital in Subbaraopeta, Tadepalligudem brings dermatology, general medicine and diabetes care together in one place, so families do not have to travel far for common and specialised needs.',a_p2:'Our doctors explain your condition in plain words, agree a treatment plan with you, and support you through follow-up. The hospital has an ICU, a modern lab and a medical pharmacy.',a_btn:'See our services',
 s_h:'Our services',s_p:'From everyday illness to skin and hair treatments, here is what we offer.',
@@ -267,7 +269,7 @@ c_h:'Visit or contact us',c_addr:'Address',c_phone:'Phone & WhatsApp',c_time:'Ti
 fm_h:'Request an appointment',fm_n:'Your name',fm_p:'Mobile number',fm_m:'Tell us your concern (optional)',fm_b:'Send on WhatsApp',fm_note:'This opens WhatsApp with your details filled in. You can also call 7013037907.',
 wa:'Hello Sasikanth Hospital, I would like to book an appointment.',cap:['Dr. D. Sasikanth Reddy','Dr. D. Ramya Krishna','Our hospital','Hospital entrance']},
 te:{name:'శశికాంత్ హాస్పిటల్',n_about:'మా గురించి',n_services:'సేవలు',n_doctors:'వైద్యులు',n_gallery:'గ్యాలరీ',n_videos:'వీడియోలు',n_faq:'ప్రశ్నలు',n_contact:'సంప్రదించండి',book:'అపాయింట్‌మెంట్',
-tagline:'చర్మం, జనరల్ & డయాబెటిస్',h1:'మీ చర్మానికి, మీ ఆరోగ్యానికి ఒకే చోట శ్రద్ధ.',sub:'తాడేపల్లిగూడెంలో చర్మ వ్యాధులు, సాధారణ వైద్యం మరియు మధుమేహ సంరక్షణ. ఇద్దరు అనుభవజ్ఞులైన వైద్యులు, 24 గంటల అత్యవసర సేవలు.',book2:'అపాయింట్‌మెంట్ బుక్ చేయండి',call:'కాల్ చేయండి 7013037907',
+tagline:'చర్మం, జనరల్ & డయాబెటిస్',namesub:'తాడేపల్లిగూడెం పట్టణంలో ప్రసిద్ధ చర్మ మరియు ఆరోగ్య సంరక్షణ.',h1:'మీ చర్మానికి, మీ ఆరోగ్యానికి ఒకే చోట శ్రద్ధ.',sub:'తాడేపల్లిగూడెంలో చర్మ వ్యాధులు, సాధారణ వైద్యం మరియు మధుమేహ సంరక్షణ. ఇద్దరు అనుభవజ్ఞులైన వైద్యులు, 24 గంటల అత్యవసర సేవలు.',book2:'అపాయింట్‌మెంట్ బుక్ చేయండి',call:'కాల్ చేయండి 7013037907',
 st1:'సోమ–శని:',st1v:'ఉ. 10–మ. 2, సా. 5–రా. 8',st2:'ఆదివారం:',st2v:'ఉ. 10–మ. 1',st3:'అత్యవసరం 24/7:',
 a_h:'శశికాంత్ హాస్పిటల్ గురించి',a_p1:'తాడేపల్లిగూడెం, సుబ్బారావుపేటలోని శశికాంత్ హాస్పిటల్‌లో చర్మ వైద్యం, జనరల్ మెడిసిన్ మరియు మధుమేహ సంరక్షణ ఒకే చోట అందుబాటులో ఉన్నాయి.',a_p2:'మా వైద్యులు మీ సమస్యను సులభమైన మాటల్లో వివరించి, మీతో చర్చించి చికిత్స ప్రణాళికను నిర్ణయిస్తారు. ఐసీయూ, ఆధునిక ల్యాబ్, మెడికల్ ఫార్మసీ సదుపాయాలు ఉన్నాయి.',a_btn:'మా సేవలు చూడండి',
 s_h:'మా సేవలు',s_p:'రోజువారీ అనారోగ్యాల నుండి చర్మం, జుట్టు చికిత్సల వరకు మేము అందించే సేవలు.',
